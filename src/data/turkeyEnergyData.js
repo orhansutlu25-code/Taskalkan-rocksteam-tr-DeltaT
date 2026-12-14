@@ -65,18 +65,32 @@ export const OPEN_DATA_SOURCES = [
     status: 'İlçe Formülü',
   },
   {
-    id: 'shura',
-    name: 'SHURA Enerji Dönüşümü Merkezi Raporları',
-    scope: 'İl Bazlı Şebeke Kısıt Maliyetleri (Mart 2025) & Yıllık ~6,2 TWh Güneş/Rüzgar Kesintisi (2026)',
+    id: 'shura_2025',
+    name: 'SHURA Gündem Sayı 3: Batarya Enerji Depolama Sistemleri (Mart 2025)',
+    scope: 'EPİAŞ verisiyle 1 Ocak 2022 – 20 Nisan 2024 dönemini kapsayan il bazlı kısıt yönetimi maliyeti (milyon TL) tek grafiği',
+    url: 'https://shura.org.tr/wp-content/uploads/2025/03/SHURA-GUNDEM-Sayi-3-Mart-2025.pdf',
+    status: '2022–2024 İl Kısıt',
+  },
+  {
+    id: 'shura_2026',
+    name: 'SHURA Haziran 2026 LMP Raporu',
+    scope: '2035 yılı simülasyon sonucu: Plansız kesinti ulusal tek fiyatta ~6,2 TWh | bölgesel fiyatlamada 0,9 TWh | düğüm bazlı (LMP) fiyatlamada 0,2 TWh',
     url: 'https://shura.org.tr/wp-content/uploads/2026/06/SHURA-2026-06-Rapor-LMP_TR-1.pdf',
-    status: 'Kısıt Katmanı',
+    status: '2035 Simülasyonu',
   },
   {
     id: 'eptr2',
     name: 'EPİAŞ eptr2 (Apache-2.0) & LowCarbonPower',
     scope: 'Saatlik Yük Atma Talimatları (YAT) + Türkiye Aylık/Yıllık Üretim Verisi',
-    url: 'https://github.com/Tideseed/eptr2',
+    url: 'https://lowcarbonpower.org/region/Turkey',
     status: 'YAT Bağlayıcı',
+  },
+  {
+    id: 'erkanozhan',
+    name: 'GitHub Türkiye Yenilenebilir Enerji (1960–2023 • MIT)',
+    scope: 'erkanozhan/renewable_energy uzun dönem tarihsel yenilenebilir trend serisi',
+    url: 'https://github.com/erkanozhan/renewable_energy',
+    status: 'AI Eğitim Bazı',
   },
 ];
 

@@ -356,7 +356,7 @@ export default function TurkeyEnergyMap({
       >
         <div style={{ fontWeight: 700, marginBottom: 5, color: '#e2e8f0' }}>
           {mapLayerMode === 'suitability'
-            ? 'Taş Pili Kurulum Skoru (EPİAŞ YAT/SHURA + Tarım Isısı)'
+            ? 'Taş Pili Kurulum Skoru (SHURA 2022–2024 Kısıt + 2035 LMP + Tarım Isısı)'
             : `Saat ${String(snapshot.hour).padStart(2, '0')}:00 İl Enerji Dengesi (${showAfterBattery ? 'TaşKalkan Sonrası' : 'Ham Şebeke'})`}
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>

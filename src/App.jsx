@@ -8,7 +8,7 @@ import {
   CloudOff,
   Layers,
   SlidersHorizontal,
-  Star,
+  BrainCircuit,
 } from 'lucide-react';
 import { OPERATION_MODES, STORAGE_MATERIALS, TOP_5_SUITABLE_PROVINCES } from './data/turkeyEnergyData';
 import { computeNationalSnapshot } from './engine/thermalBatteryEngine';
@@ -17,11 +17,15 @@ import HourlySimulatorPanel from './components/HourlySimulatorPanel';
 import ProvinceDetailDrawer from './components/ProvinceDetailDrawer';
 import NationalOverviewTab from './components/NationalOverviewTab';
 import EngineeringLabTab from './components/EngineeringLabTab';
+import AiForecastTab from './components/AiForecastTab';
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState('map'); // 'map' | 'engineering' | 'overview'
+  const [activeTab, setActiveTab] = useState('map'); // 'map' | 'engineering' | 'overview' | 'ai'
   const [geoJson, setGeoJson] = useState(null);
   const [geoError, setGeoError] = useState(null);
+  const [forecastData, setForecastData] = useState(null);
+  const [scenarioKey, setScenarioKey] = useState('trend');
+  const [horizonMonths, setHorizonMonths] = useState(3);
 
   const [hour, setHour] = useState(19);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -42,6 +46,14 @@ export default function App() {
   });
 
   useEffect(() => {
+    if (window.__AI_FORECAST_DATA__) {
+      setForecastData(window.__AI_FORECAST_DATA__);
+    } else {
+      fetch('/data/ai_forecast.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => d && setForecastData(d))
+        .catch(() => {});
+    }
     if (window.__TR_CITIES_GEOJSON__) {
       setGeoJson(window.__TR_CITIES_GEOJSON__);
       return;
@@ -111,6 +123,12 @@ export default function App() {
             onClick={() => setActiveTab('overview')}
           >
             <BarChart3 size={15} /> Mevcut Tasarruf & Türkiye Veri Grafikleri
+          </button>
+          <button
+            className={`nav-tab ${activeTab === 'ai' ? 'active' : ''}`}
+            onClick={() => setActiveTab('ai')}
+          >
+            <BrainCircuit size={15} /> Yapay Zeka Tahmin & Senaryolar
           </button>
         </nav>
       </header>
@@ -339,6 +357,18 @@ export default function App() {
 
       {activeTab === 'overview' && (
         <NationalOverviewTab snapshot={snapshot} hour={hour} onJumpToMapProvince={handleJumpToProvince} />
+      )}
+
+      {activeTab === 'ai' && (
+        <AiForecastTab
+          forecastData={forecastData}
+          scenarioKey={scenarioKey}
+          onScenarioChange={setScenarioKey}
+          horizonMonths={horizonMonths}
+          onHorizonChange={setHorizonMonths}
+          selectedPlate={selectedPlate}
+          onSelectPlate={setSelectedPlate}
+        />
       )}
     </div>
   );

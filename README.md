@@ -1,81 +1,49 @@
 # TaşKalkan (RockSteam-TR)
 
-Türkiye 81 il ölçeğinde atık bazalt/sabuntaşı termal pil kurulum potansiyelini, saatlik üretim-talep dengesi, karbon etkisi ve ekonomik tasarruf verilerini inceleyen React/Vite harita platformu.
+Türkiye'deki atık bazalt ve sabuntaşını termal enerji depolamada değerlendirmek için hazırlanmış, React tabanlı bir harita ve karar destek uygulaması.
 
-## Özellikler
+## Kullanım
 
-- Türkiye il sınırı haritası ve kurulum uygunluk katmanları
-- En uygun 5 ilin görünümü
-- İl bazlı saatlik üretim, talep ve termal pil simülasyonu
-- Tarım kurutma, seracılık, endüstriyel ısı ve atık işleme kullanım modları
-- Bazalt/sabuntaşı ve silis kumu karşılaştırması
-- Taş pili ile lityum-iyon pil karşılaştırması
-- Ulusal tasarruf, atık taş, doğalgaz ikamesi ve CO2 etkisi gösterimleri
+### Geliştirme
 
-## Gereksinimler
-
-- Node.js 20 veya üzeri
-- npm
-- Modern masaüstü tarayıcı
-
-## Kurulum
+Node.js 20+ kurulu bilgisayarda proje klasöründe:
 
 ```powershell
-cd C:\Users\orhan\Downloads\taskalkan-rocksteam-tr
 npm install
-```
-
-## Geliştirme sunucusunu çalıştırma
-
-```powershell
 npm run dev
 ```
 
-Uygulama varsayılan olarak:
+Vite geliştirme sunucusu varsayılan `5173` portunu kullanır. Port doluysa otomatik olarak boş bir porta geçer.
 
-```text
-http://127.0.0.1:5174/
+### Kurulumsuz tarayıcı sürümü
+
+Bu depodaki [`standalone/TaşKalkan-Harita.html`](standalone/Ta%C5%9Fkalkan-Harita.html) dosyası modern bir tarayıcıda doğrudan açılabilir. İndirip çevrimdışı kullanmak için [`standalone/taskalkan-rocksteam-tr-hazir.zip`](standalone/taskalkan-rocksteam-tr-hazir.zip) dosyasını indirin, ZIP'i çıkartın ve içindeki HTML dosyasına çift tıklayın. Bu sürümü kullanmak için Node.js veya Vite kurulumu gerekmez.
+
+Güncel bağımsız sürümü yeniden üretmek için geliştirici bilgisayarında:
+
+```powershell
+npm run build:standalone
 ```
 
-Port başka bir uygulama tarafından kullanılmıyorsa Vite uygulamayı bu adreste açar.
+Komut çıktıları `dist-standalone/` klasörüne yazar; hazır HTML ve ZIP'i GitHub'a eklemek isterseniz `standalone/` klasöründeki dosyaları güncelleyin.
 
-## Üretim derlemesi
+### Üretim derlemesi
 
 ```powershell
 npm run build
-npm run preview
 ```
 
 Derleme çıktısı `dist/` klasörüne yazılır.
 
-## Proje yapısı
+## Özellikler
 
-```text
-index.html
-package.json
-vite.config.js
-public/
-  data/
-    tr-cities.json
-    province-centroids.json
-    live_snapshot.json
-scripts/
-  build_standalone_zip.py
-  fetch_open_data.py
-  verify_engine.mjs
-src/
-  App.jsx
-  main.jsx
-  index.css
-  components/
-  data/
-  engine/
-```
+- Türkiye'nin 81 ili için harita ve kurulum uygunluk görünümü
+- İl bazlı saatlik enerji dengesi ve termal batarya simülasyonu
+- Atık bazalt/sabuntaşı ve silis kumu karşılaştırması
+- Taş pili ve lityum-iyon pil karşılaştırması
+- Ulusal enerji, maliyet ve karbon etkisi grafikleri
+- Şehir bazında tahmin ve senaryo analizi
 
-## Temel teknolojiler
+## Teknolojiler
 
-- React 19
-- Vite 6
-- Leaflet
-- Chart.js
-- Lucide React
+React, Vite, Leaflet, Chart.js ve Lucide React.

@@ -141,9 +141,9 @@ export default function NationalOverviewTab({ snapshot, hour, onJumpToMapProvinc
         </div>
         <div className="kpi-card">
           <div>
-            <div className="kpi-label">2026 Yenilenebilir Payı</div>
+            <div className="kpi-label">2026 Yenilenebilir Payı & SHURA 2035</div>
             <div className="kpi-value mono" style={{ color: '#10b981' }}>%58,7 (152,8 TWh)</div>
-            <div className="kpi-sub">SHURA Yıllık Kesinti: ~6,2 TWh/yıl</div>
+            <div className="kpi-sub">2035 simülasyon sonucu: tek fiyat ~6,2 TWh | bölgesel 0,9 | düğüm 0,2 TWh</div>
           </div>
         </div>
         <div className="kpi-card">
