@@ -1,0 +1,34 @@
+{
+  "updated_at": "2026-12-14T09:28:30.879120+00:00",
+  "source_status": {
+    "epias": "Referans saatlik eğri + canlı API bağlayıcı hazır",
+    "huggingface_20d": "KeremTT/turkey-energy-weather-seismic-20d şeması ile kalibre edildi",
+    "teias_etkb": "2025 Tam Yıl (366.9 TWh) & 2026 Oca-Eyl (260.4 TWh, 60.2 GW puant)",
+    "ibb_open_data": "İstanbul ilçe bazlı hane/sanayi ölçekleme modeli kalibre edildi"
+  },
+  "turkey_2025": {
+    "generation_twh": 366.9,
+    "consumption_twh": 364.8
+  },
+  "turkey_2026_jan_sep": {
+    "generation_twh": 260.4,
+    "renewable_twh": 152.8,
+    "renewable_pct": 58.7,
+    "consumption_twh": 257.6,
+    "peak_demand_gw": 60.2,
+    "mix_twh": {
+      "Hidroelektrik": 81.9,
+      "Komur": 76.6,
+      "Ruzgar": 34.5,
+      "DogalGaz": 30.0,
+      "Gunes": 22.2,
+      "Jeotermal": 8.1,
+      "Biyokutle": 6.1,
+      "AtikIsiVeDiger": 1.1
+    }
+  },
+  "huggingface_meta": {
+    "offline_fallback": true,
+    "reason": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  }
+}
