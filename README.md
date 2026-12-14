@@ -4,7 +4,7 @@ Python ile veri analizini, TypeScript + Vite ile tek ekranlı web arayüzünü k
 
 ## Klasörler
 
-- `data/` - örnek CSV ve 52.584 saatlik kayıttan oluşan enerji veri seti (`full_data.csv`)
+- `data/` - örnek CSV, enerji veri seti (`full_data.csv`) ve kaynak arşivi (`archive.zip`)
 - `analysis/analyze.py` - veriyi temizler, CSV/JSON çıktıları üretir ve grafik oluşturur
 - `public/data/` - analiz sonuçlarının web arayüzüne aktarıldığı klasör
 - `src/` - TypeScript arayüzü
