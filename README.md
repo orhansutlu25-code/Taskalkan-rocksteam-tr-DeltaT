@@ -1,78 +1,43 @@
-# Delta-T Veri Panosu
+# TaşKalkan (RockSteam-TR)
 
-CSV dosyalarını tarayıcıda incelemek, sütunlara göre gruplamak ve grafik oluşturmak için TypeScript + Vite arayüzü. Depoda ayrıca örnek bir Python analiz betiği ve isteğe bağlı FastAPI servisi bulunur.
+Türkiye 81 il ölçeğinde atık bazalt/sabuntaşı termal pil kurulum potansiyelini, saatlik üretim-talep dengesi, karbon etkisi ve ekonomik tasarruf verilerini inceleyen React/Vite harita platformu.
 
 ## Özellikler
 
-- CSV dosyası seçip ilk 20 satırını önizleme
-- Gruplama ve sayısal değer sütunlarını arayüzden seçme
-- Toplam, ortalama ve kayıt sayılarını tabloda görme
-- Grafiği PNG olarak indirme
-
-Arayüz seçilen CSV'yi tarayıcıda okur; arayüzü kullanmak için Python API'sini başlatmak gerekmez.
-
-## Depodaki veri
-
-- `data/full_data.csv` - 2018'den başlayan saatlik enerji tüketimi, üretimi ve kaynak değerleri
-- `data/archive.zip` - aynı veri setinin gönderilen özgün arşivi
-- `data/sample.csv` - Python analiz betiğiyle uyumlu örnek veri (`date`, `category`, `amount` sütunları)
-
-`full_data.csv` arayüzde açılabilir. Python betiği ve API ise `date`, `category`, `amount` sütunlarını bekler; enerji CSV'sini doğrudan bu iki bileşene vermeyin.
+- Türkiye il sınırı haritası ve kurulum uygunluk katmanları
+- En uygun 5 ilin görünümü
+- İl bazlı saatlik üretim, talep ve termal pil simülasyonu
+- Tarım kurutma, seracılık, endüstriyel ısı ve atık işleme kullanım modları
+- Bazalt/sabuntaşı ve silis kumu karşılaştırması
+- Taş pili ile lityum-iyon pil karşılaştırması
+- Ulusal tasarruf, atık taş, doğalgaz ikamesi ve CO2 etkisi gösterimleri
 
 ## Gereksinimler
 
-- Arayüz için Node.js 20 veya üzeri
-- Python analiz betiği/API için Python 3.10 veya üzeri
+- Node.js 20 veya üzeri
+- npm
+- Modern masaüstü tarayıcı
 
 ## Kurulum
 
-Proje klasöründe Node.js paketlerini kurun:
-
 ```powershell
+cd C:\Users\orhan\Downloads\taskalkan-rocksteam-tr
 npm install
 ```
 
-Python betiğini veya API'yi kullanacaksanız ayrıca Python bağımlılıklarını kurun:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-```
-
-## Web arayüzünü çalıştırma
+## Geliştirme sunucusunu çalıştırma
 
 ```powershell
 npm run dev
 ```
 
-Terminalde görünen yerel adresi (genellikle `http://localhost:5173`) tarayıcıda açın. **CSV dosyası** alanından `data/full_data.csv` veya kendi CSV dosyanızı seçin ve **Dosyayı Analiz Et** düğmesine basın. Gruplama ve değer alanlarını değiştirerek sonucu inceleyebilir, grafiği PNG olarak indirebilirsiniz.
+Uygulama varsayılan olarak:
 
-CSV'nin ilk satırı sütun başlıkları olmalı; sonraki satırlarda aynı sayıda sütun bulunmalıdır. Toplanabilir değer seçeneği görünmesi için sütundaki dolu değerlerin sayısal olması gerekir.
-
-## Python analiz betiği
-
-Örnek veriyle kategori toplamı, ortalama ve kayıt sayısını hesaplar; CSV, JSON ve PNG çıktıları `public/data/` klasörüne yazar:
-
-```powershell
-python analysis/analyze.py
+```text
+http://127.0.0.1:5174/
 ```
 
-Betik `date`, `category` ve `amount` başlıklarını bekler. Uyumlu başka bir CSV için:
-
-```powershell
-python analysis/analyze.py --input data/sample.csv --output public/data --chart public/data/sales.png
-```
-
-## İsteğe bağlı API
-
-API, aynı `date`, `category` ve `amount` sütunlarına sahip CSV dosyalarını işler. Arayüz API'yi çağırmaz; API'yi ayrı test etmek veya kullanmak için:
-
-```powershell
-npm run api
-```
-
-Sağlık kontrolü `http://127.0.0.1:8000/api/health`, analiz uç noktası ise `POST /api/analyze` adresidir. Analiz isteğinde CSV dosyasını `file` adlı multipart alanıyla gönderin.
+Port başka bir uygulama tarafından kullanılmıyorsa Vite uygulamayı bu adreste açar.
 
 ## Üretim derlemesi
 
@@ -80,3 +45,37 @@ Sağlık kontrolü `http://127.0.0.1:8000/api/health`, analiz uç noktası ise `
 npm run build
 npm run preview
 ```
+
+Derleme çıktısı `dist/` klasörüne yazılır.
+
+## Proje yapısı
+
+```text
+index.html
+package.json
+vite.config.js
+public/
+  data/
+    tr-cities.json
+    province-centroids.json
+    live_snapshot.json
+scripts/
+  build_standalone_zip.py
+  fetch_open_data.py
+  verify_engine.mjs
+src/
+  App.jsx
+  main.jsx
+  index.css
+  components/
+  data/
+  engine/
+```
+
+## Temel teknolojiler
+
+- React 19
+- Vite 6
+- Leaflet
+- Chart.js
+- Lucide React

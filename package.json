@@ -1,21 +1,23 @@
 {
-  "name": "delta-t",
+  "name": "taskalkan-rocksteam-tr",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "api": "python -m uvicorn api.main:app --reload --port 8000",
-    "build": "tsc && vite build",
+    "build": "vite build",
+    "build:standalone": "vite build --config vite.config.standalone.js && python scripts/build_standalone_zip.py",
     "preview": "vite preview"
   },
   "dependencies": {
     "chart.js": "^4.4.7",
-    "papaparse": "^5.7.2"
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/papaparse": "^5.5.3",
-    "typescript": "^5.7.2",
-    "vite": "^6.0.5"
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.1.0"
   }
 }
