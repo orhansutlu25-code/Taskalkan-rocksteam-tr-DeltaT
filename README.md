@@ -58,6 +58,17 @@ npm run build:standalone
 
 Üretim dosyaları sırasıyla `dist/` ve `dist-standalone/` klasörlerine yazılır.
 
+## Kaynakça
+
+- [Low-Carbon Power — Türkiye](https://lowcarbonpower.org/region/Turkey): Türkiye'nin elektrik üretim kaynaklarına ilişkin genel bakış.
+- [EPTR2 (Tideseed)](https://github.com/Tideseed/eptr2): EPİAŞ Şeffaflık Platformu verileriyle çalışmak için açık kaynak araç.
+- [EPİAŞ Şeffaflık Platformu](https://seffaflik.epias.com.tr/): Elektrik piyasası şeffaflık verileri.
+- [Hugging Face — Türkiye enerji ve hava durumu veri kümesi](https://huggingface.co/datasets/KeremTT/turkey-energy-weather-seismic-20d): 20 il için iklim ve enerji verileri.
+- [Türkiye yenilenebilir enerji verileri (erkanozhan)](https://github.com/erkanozhan/renewable_energy): 1960–2023 dönemi yenilenebilir enerji verileri.
+- [TEİAŞ — Türkiye elektrik üretim ve iletim istatistikleri](https://www.teias.gov.tr/turkiye-elektrik-uretim-iletim-istatistikleri): Resmî üretim ve iletim istatistikleri.
+- [Enerji ve Tabii Kaynaklar Bakanlığı — Elektrik](https://enerji.gov.tr/bilgi-merkezi-enerji-elektrik): Bakanlığın elektrik bilgi merkezi.
+- [Blue Energy — Elektrik üretimi](https://blueenergy.com.tr/elektrik-uretimi): Elektrik üretimine ilişkin bilgilendirme.
+
 ## Teknolojiler
 
 React, Vite, Leaflet, Chart.js ve Lucide React.
