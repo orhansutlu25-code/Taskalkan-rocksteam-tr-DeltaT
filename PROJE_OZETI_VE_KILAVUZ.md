@@ -1,7 +1,7 @@
 # TaşKalkan (RockSteam-TR) — Proje Özeti, Amacı ve Kullanım Kılavuzu
 
 ## 1. Projenin Amacı Nedir?
-**TaşKalkan (RockSteam-TR)**, Türkiye’deki atıl veya ucuz yenilenebilir elektriği (güneş ve rüzgar fazlasını) taş ocaklarından çıkan **atık bazalt veya sabuntaşı kırığında (500–600°C)** ısı olarak depolayan ve ihtiyaç anında **%100 doğrudan sıcak hava (100–300°C)** olarak ısıtmada (tarımsal kurutma, sera ısıtma, tesis/bina ısıtma) kullanan COP31 uyumlu bir karar destek ve harita platformudur.
+**TaşKalkan (RockSteam-TR)**, Türkiye’deki atıl(üretim fazlalılı sebebiyle depolayamadığımız enerji) enerji veya ucuz yenilenebilir  elektriği (güneş ve rüzgar fazlasını) taş ocaklarından çıkan **atık bazalt veya sabuntaşı kırığında (500–600°C)** ısı olarak depolayan ve ihtiyaç anında **%100 doğrudan sıcak hava (100–300°C)** olarak ısıtmada (tarımsal kurutma, sera ısıtma, tesis/bina ısıtma) kullanan COP31 uyumlu bir karar destek ve harita platformudur.
 
 **Temel Mühendislik Kuralı (Tek Yöntem):**
 > **Depoya Soğuk Hava Girer → 500–600°C Atık Bazalt/Sabuntaşı Kırığından Geçerek Isınır → 100–300°C Sıcak Hava Doğrudan Isıtmada Kullanılır.**
