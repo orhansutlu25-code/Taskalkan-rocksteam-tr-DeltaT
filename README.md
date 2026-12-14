@@ -32,25 +32,27 @@ npm install
 
 ## Çalıştırma
 
-Analizi çalıştırın. Üretilen dosyalar `public/data/` klasörüne yazılır:
+Örnek CSV ile terminalden analiz çalıştırın:
 
 ```powershell
 python analysis/analyze.py
 ```
 
-Önce varsayılan örnek veriyle grafikleri oluşturmak için:
+Arayüzü açmak için önce Python API'sini başlatın:
 
 ```powershell
-python analysis/analyze.py --input data/sample.csv --output public/data --chart public/data/sales.png
+npm run api
 ```
 
-Web arayüzünü başlatın:
+İkinci terminalde web arayüzünü başlatın:
 
 ```powershell
 npm run dev
 ```
 
-Tarayıcıda Vite'nin verdiği adresi açın (varsayılan olarak `http://localhost:5173`).
+Tarayıcıda `http://localhost:5173` adresini açın. Üstteki dosya seçim alanından bir CSV seçip **Dosyayı Analiz Et** düğmesine tıklayın.
+
+CSV dosyasının `date`, `category` ve `amount` sütunlarını içermesi gerekir.
 
 Üretim derlemesi:
 

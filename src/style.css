@@ -51,6 +51,52 @@ h1 {
   font-weight: 700;
 }
 
+.upload-panel {
+  margin-bottom: 18px;
+  padding: 18px;
+  border: 1px solid #dbe3f0;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.upload-panel label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.upload-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.upload-actions input {
+  max-width: 100%;
+}
+
+.upload-actions button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #4f46e5;
+  color: #ffffff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.upload-actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.requirements {
+  margin: 10px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
 .dashboard {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
@@ -80,6 +126,10 @@ h1 {
 
 .table-wrap {
   overflow-x: auto;
+}
+
+.preview-panel {
+  margin-top: 18px;
 }
 
 table {

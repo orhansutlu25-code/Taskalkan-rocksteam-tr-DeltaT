@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "api": "python -m uvicorn api.main:app --reload --port 8000",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },
