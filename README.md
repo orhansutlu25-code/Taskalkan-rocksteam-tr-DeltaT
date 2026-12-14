@@ -4,7 +4,7 @@ Python ile veri analizini, TypeScript + Vite ile tek ekranlı web arayüzünü k
 
 ## Klasörler
 
-- `data/` - analiz için örnek CSV girdisi
+- `data/` - örnek CSV ve 52.584 saatlik kayıttan oluşan enerji veri seti (`full_data.csv`)
 - `analysis/analyze.py` - veriyi temizler, CSV/JSON çıktıları üretir ve grafik oluşturur
 - `public/data/` - analiz sonuçlarının web arayüzüne aktarıldığı klasör
 - `src/` - TypeScript arayüzü
@@ -32,27 +32,21 @@ npm install
 
 ## Çalıştırma
 
-Örnek CSV ile terminalden analiz çalıştırın:
+Örnek CSV ile Python analizini çalıştırın:
 
 ```powershell
 python analysis/analyze.py
 ```
 
-Arayüzü açmak için önce Python API'sini başlatın:
-
-```powershell
-npm run api
-```
-
-İkinci terminalde web arayüzünü başlatın:
+Web arayüzünü başlatın:
 
 ```powershell
 npm run dev
 ```
 
-Tarayıcıda `http://localhost:5173` adresini açın. Üstteki dosya seçim alanından bir CSV seçip **Dosyayı Analiz Et** düğmesine tıklayın.
+Tarayıcıda `http://localhost:5173` adresini açın. Dosya seçim alanından `data/full_data.csv` dosyasını seçip **Dosyayı Analiz Et** düğmesine tıklayın. Arayüz CSV'yi tarayıcıda okur; `npm run api` başlatmak gerekmez.
 
-CSV dosyasının `date`, `category` ve `amount` sütunlarını içermesi gerekir.
+Bu veri seti saatlik enerji tüketimi, üretimi ve kaynak değerlerini içerir. Arayüzde gruplama ve sayısal değer sütunlarını seçebilirsiniz. Python `analysis/analyze.py` örneği ise `date`, `category` ve `amount` sütunlu `data/sample.csv` dosyasını kullanır.
 
 Üretim derlemesi:
 
