@@ -17,7 +17,7 @@ Vite geliştirme sunucusu varsayılan `5173` portunu kullanır. Port doluysa oto
 
 ### Kurulumsuz tarayıcı sürümü
 
-Bu depodaki [`standalone/TaşKalkan-Harita.html`](standalone/Ta%C5%9Fkalkan-Harita.html) dosyası modern bir tarayıcıda doğrudan açılabilir. İndirip çevrimdışı kullanmak için [`standalone/taskalkan-rocksteam-tr-hazir.zip`](standalone/taskalkan-rocksteam-tr-hazir.zip) dosyasını indirin, ZIP'i çıkartın ve içindeki HTML dosyasına çift tıklayın. Bu sürümü kullanmak için Node.js veya Vite kurulumu gerekmez.
+Bu depodaki [`standalone/TaşKalkan-Harita.html`](standalone/Ta%C5%9FKalkan-Harita.html) dosyası modern bir tarayıcıda doğrudan açılabilir. İndirip çevrimdışı kullanmak için [`standalone/taskalkan-rocksteam-tr-hazir.zip`](standalone/taskalkan-rocksteam-tr-hazir.zip) dosyasını indirin, ZIP'i çıkartın ve içindeki HTML dosyasına çift tıklayın. Bu sürümü kullanmak için Node.js veya Vite kurulumu gerekmez.
 
 Güncel bağımsız sürümü yeniden üretmek için geliştirici bilgisayarında:
 
