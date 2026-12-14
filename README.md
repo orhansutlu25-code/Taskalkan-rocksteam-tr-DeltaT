@@ -19,6 +19,10 @@ Vite geliştirme sunucusu varsayılan `5173` portunu kullanır. Port doluysa oto
 
 Bu depodaki [`standalone/TaşKalkan-Harita.html`](standalone/Ta%C5%9FKalkan-Harita.html) dosyası modern bir tarayıcıda doğrudan açılabilir. İndirip çevrimdışı kullanmak için [`standalone/taskalkan-rocksteam-tr-hazir.zip`](standalone/taskalkan-rocksteam-tr-hazir.zip) dosyasını indirin, ZIP'i çıkartın ve içindeki HTML dosyasına çift tıklayın. Bu sürümü kullanmak için Node.js veya Vite kurulumu gerekmez.
 
+### Tam kaynak kodu
+
+Projenin kaynak kodunu, verilerini ve yapılandırma dosyalarını içeren [tam kaynak ZIP'ini](downloads/taskalkan-rocksteam-tr-source.zip) indirebilirsiniz. ZIP'i çıkarttıktan sonra geliştirme sunucusunu çalıştırmak için Node.js 20+ kurun ve `npm install` ardından `npm run dev` komutlarını çalıştırın.
+
 Güncel bağımsız sürümü yeniden üretmek için geliştirici bilgisayarında:
 
 ```powershell
