@@ -8,10 +8,14 @@ Türkiye'de atık bazalt ve sabuntaşını termal enerji depolamada değerlendir
 - [Kurulumsuz sürümü indir (ZIP)](standalone/taskalkan-rocksteam-tr-hazir.zip)
 - [Tam kaynak kodunu indir (ZIP)](downloads/taskalkan-rocksteam-tr-source.zip)
 - [Prompt Book (PDF)](docs/Promt%20Book.pdf)
+- [YZ Kullanım Beyanı (PDF)](docs/YZ-Kullanim-Beyani.pdf)
+- [Sunum: Problemimiz ne? (PDF)](docs/Problemimiz%20ne.pdf)
 
 ## Belgeler
 
 - [Prompt Book](docs/Promt%20Book.pdf)
+- [YZ Kullanım Beyanı](docs/YZ-Kullanim-Beyani.pdf)
+- [Sunum: Problemimiz ne?](docs/Problemimiz%20ne.pdf)
 - [Proje özeti ve kullanım kılavuzu](PROJE_OZETI_VE_KILAVUZ.md)
 
 ## Proje hakkında
